@@ -1,0 +1,113 @@
+/* Fonts */
+@font-face {
+    font-family: 'SafiraMarch';
+    src: url(safira_march/Safira\ March\ Personal\ Use\ Only.ttf);
+}
+@font-face {
+    font-family: 'Bogota';
+    src: url(bogota/Bogota\ Personal\ Use\ Only.ttf);
+}
+
+/* 🌟 Reset */
+body{
+margin:0;
+padding:0;
+font-family:Arial;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+height:100vh;
+ background: linear-gradient(180deg, #ffbb94, #fb9590, #dc586d, #b22b54, #852e4e, #741054);
+overflow-x:hidden;
+width: 100vw;
+height: 100vh;
+}
+
+/* 📦 Main container 
+#mainContent{
+width:90%;
+max-width:400px;
+background:linear-gradient(120deg,#ff9a9e,#f9c1b2);
+padding:20px;
+border-radius:20px;
+box-shadow:0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+/* 📝 Headings */
+h1{
+font-size:8vw;
+margin:10px 0;
+color: #000000;
+text-shadow: 5px 5px 5px #8e0e0e;
+font-family: 'SafiraMarch';
+
+}
+
+h2{
+font-size:5vw;
+color: rgb(0, 0, 0);
+}
+
+/* 🔘 Button */
+button{
+padding:15px 25px;
+font-size:5vw;
+background:linear-gradient(135deg,#fffbcd,#df3d4d,#ec0958);
+color:white;
+border:none;
+border-radius:100px;
+cursor:pointer;
+margin-top:15px;
+font-family: 'Bogota';
+
+      
+
+}
+
+/* ✨ Glow effect */
+.glow{
+color:rgb(255, 252, 252);
+text-shadow:0 0 10px #ff4d6d,
+            0 0 20px #ff4d6d,
+            0 0 40px #ff1e4d;
+}
+
+/* 📸 Gallery */
+.gallery img{
+width:80%;
+max-width:170px;
+margin:10px;
+border-radius:10px;
+}
+
+/* 🎈 Balloon animation */
+@keyframes float{
+0%{transform:translateY(0);}
+100%{transform:translateY(-100vh);}
+}
+
+/* ❤️ Heart fall */
+@keyframes fall{
+0%{transform:translateY(0);}
+100%{transform:translateY(100vh);}
+}
+
+/* 📱 Mobile Extra Fix */
+@media (max-width:600px){
+
+h1{
+font-size:9vw;
+}
+
+button{
+font-size:6vw;
+padding:12px 20px;
+}
+
+.gallery img{
+width:90%;
+}
+
+}
